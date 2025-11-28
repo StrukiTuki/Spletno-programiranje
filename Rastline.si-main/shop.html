@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rastline.si - Trgovina</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <!-- Navigacijska vrstica -->
+    <nav class="navbar navbar-expand-lg shadow-sm nav-design">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <i class="bi bi-flower1 footer-logo"></i>
+                <span class="store-name">Rastline.si</span>
+            </a>   
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Linki -->
+            <div class="collapse navbar-collapse nav-links" id="#navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Trgovina</a></li>
+                    <li class="nav-item"><a class="nav-link" href="service.html">Storitev</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">O nas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Kontakt</a></li>
+                    <li class="nav-item"><a class="nav-link" href="basket.html">Košarica</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav> 
+
+    <!-- Vrh strani -->
+    <header class="hero shop d-flex align-items-center text-center text-light">
+        <div class="container">
+            <h1>Trgovina</h1>
+            <p>Izberite med sobnimi rastlinami, cvetličnimi aranžmaji in cvetličnimi lonci</p>
+        </div>
+    </header>
+
+    <!-- Opis kategorij -->
+    <section class="filter-section">
+        <div class="container py-5">
+            <h2>Kategorije</h2>
+
+            <hr>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <a href="#sobneRastline"><h3>Sobne rastline</h3></a>
+                </div>
+
+                <div class="col-md-4">
+                    <a href="#cvetlicniAranzmaji"><h3>Cvetlični aranžmaji</h3></a>
+                </div>
+
+                <div class="col-md-4">
+                    <a href="#cvetlicniLonci"><h3>Cvetlični lonci</h3></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container py-5">
+        <!-- Sobne rastline -->
+        <section id="sobneRastline">
+            <h2 class="text-center mb-4">Sobne rastline</h2>
+
+            <div class="items-grid">
+                <div id="monstera" class="shop-item-card">
+                    <img src="slike/monstera.jpg" alt="Monstera" class="img-fluid">
+                    <h5>Monstera Deliciosa</h5>
+                    <p>Elegantna sobna rastlina z velikimi listi</p>
+                    <p> 24,99 €</p>
+                    <button>Dodaj v košarico</button>
+                </div>
+
+                <div id="pilea" class="shop-item-card">
+                    <img src="slike/pilea1.jpg" alt="Pilea" class="img-fluid">
+                    <h5>Pilea</h5>
+                    <p>Sobna rastlina vesela jutranjega sonca</p>
+                    <p> 14,99 €</p>
+                    <button>Dodaj v košarico</button>
+                </div>
+
+                <div id="spatifil" class="shop-item-card">
+                    <img src="slike/spatifil.jpg" alt="Spatifil" class="img-fluid">
+                    <h5>Spatifil</h5>
+                    <p>Priljubljena in elegantna rastlina</p>
+                    <p>29,99 €</p>
+                    <button>Dodaj v košarico</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aranžmaji -->
+        <section id="cvetlicniAranzmaji" class="mt-5">
+            <h2 class="text-center mb-4">Cvetlični aranžmaji</h2>
+
+            <div class="items-grid">
+                <div id="pomladniSopek" class="shop-item-card">
+                    <img src="slike/pomlad.jpg" alt="Pomladni šopek" class="img-fluid">
+                    <h5>Pomladni šopek</h5>
+                    <p>Barvit aranžma</p>
+                    <p>39,99 €</p>
+                    <button>Dodaj v košarico</button>
+                </div>
+
+                <div id="poletniSopek" class="shop-item-card">
+                    <img src="slike/poletje.jpg" alt="Poletni šopek" class="img-fluid">
+                    <h5>Poletni šopek</h5>
+                    <p>Eksplozija barv in veselja</p>
+                    <p>39,99 €</p>
+                    <button>Dodaj v košarico</button>
+                </div>
+
+                <div id="jesenksiSopek" class="shop-item-card">
+                    <img src="slike/jesen.jpg" alt="Jesenski šopek" class="img-fluid">
+                    <h5>Jesenski šopek</h5>
+                    <p>Eleganten in topel</p>
+                    <p>39,99 €</p>
+                    <button>Dodaj v košarico</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lonci -->
+        <section id="cvetlicniLonci" class="mt-5">
+            <h2 class="text-center mb-4">Cvetlični lonci</h2>
+
+            <div class="items-grid">
+                <div id="pravokotniLonec" class="shop-item-card">
+                    <img src="slike/lonec.jpg" alt="Pravokotni lonec" class="img-fluid">
+                    <h5>Pravokotni lonec</h5>
+                    <p>Ročno izdelan, primeren za zunanjo uporabo</p>
+                    <p>13,80 €</p>
+                    <button>Dodaj v košarico</button>
+                </div>
+
+                <div id="sukulenteLonec" class="shop-item-card">
+                    <img src="slike/lonec1.jpg" alt="Lonček za sukulente" class="img-fluid">
+                    <h5>Lonček za sukulente</h5>
+                    <p>Ročno izdelan, primeren za manjše rastline</p>
+                    <p>3,99 €</p>
+                    <button>Dodaj v košarico</button>
+                </div>
+
+                <div id="keramicniLonec" class="shop-item-card">
+                    <img src="slike/lonec2.jpg" alt="Keramični lonec" class="img-fluid">
+                    <h5>Keramični lonec</h5>
+                    <p>Keramični lonec, raličnih velikosti</p>
+                    <p>6,99 €</p>
+                    <button>Dodaj v košarico</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Spodnji del strani -->
+    <footer class="footer-design">
+        <div class="container">
+            <div class="footer-top">
+                <!-- Leva -->
+                <div class="footer-left">
+                    <i class="bi bi-flower1 footer-logo"></i>
+                    <span class="footer-brand">Rastline.si</span>
+                </div>
+
+                <!-- Sredina -->
+                <div class="footer-center">
+                    <a href="index.html">Domov</a>
+                    <a href="shop.html">Trgovina</a>
+                    <a href="about.html">O nas</a>
+                    <a href="contact.html">Kontakt</a>
+                </div>
+
+                <!-- Desno -->
+                <div class="footer-right">
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+                &copy; 2025 Rastline.si
+            </div>
+        </div>
+    </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
